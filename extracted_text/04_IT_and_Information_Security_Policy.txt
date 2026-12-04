@@ -1,0 +1,95 @@
+
+--- Page 1 ---
+Northwind Technologies Pvt. Ltd. | Internal Use Only
+Page 1
+Northwind Technologies Pvt. Ltd.
+IT and Information Security Policy
+Document Code: NW-IT-004  |  Version: 4.1  |  Effective: January 1, 2026  |  Owner: IT Security Office
+1. Purpose and Scope
+This policy protects Northwind's information assets, systems and customer data. It applies to all
+employees, contractors and third parties who access Northwind systems.
+2. Data Classification
+Class
+Description
+Examples
+Handling
+Public
+Approved for external
+release
+Marketing material,
+job ads
+No restrictions
+Internal
+For employees only
+Policies, org charts
+Do not share
+externally
+Confidential
+Business-sensitive
+Contracts, financials,
+source code
+Encrypted storage
+and transfer;
+need-to-know access
+Restricted
+Highest sensitivity
+Customer PII,
+credentials, HR
+records
+Encrypted, access
+logged, approval of
+data owner required
+3. Passwords and Authentication
+•
+Passwords must be at least 14 characters and must be changed every 90 days.
+•
+Password reuse of the last 12 passwords is prohibited.
+•
+Multi-factor authentication (MFA) is mandatory for email, VPN, cloud consoles and code
+repositories.
+•
+Accounts lock for 15 minutes after 5 failed login attempts.
+•
+Use of the company-approved password manager is required.
+4. Devices and Acceptable Use
+•
+Company laptops are encrypted (BitLocker) and managed via Microsoft Intune.
+•
+Personal devices (BYOD) may access email only via the managed mobile app and require
+device registration.
+•
+USB storage devices are blocked by default; exceptions require IT Security approval.
+•
+Employees must lock their screens when leaving the desk (automatic lock after 5 minutes).
+•
+Installing unlicensed or unapproved software is prohibited.
+
+--- Page 2 ---
+Northwind Technologies Pvt. Ltd. | Internal Use Only
+Page 2
+5. Use of AI Tools
+Employees may use approved generative AI tools (e.g., the company's Azure AI Foundry
+deployments) for work. Confidential and Restricted data must not be entered into public AI tools.
+AI-generated content must be reviewed by a human before being shared with customers. Any new
+AI use case that touches customer data requires a Responsible AI review covering fairness,
+reliability and safety, privacy and security, inclusiveness, transparency and accountability.
+6. Incident Reporting
+Suspected security incidents (phishing, lost devices, data leaks) must be reported to
+security@northwind-tech.example or Ext. 1199 immediately, and in no case later than 1 hour of
+discovery. Lost or stolen devices must be reported within 2 hours so they can be remotely wiped.
+Severity levels: Sev-1 (data breach or outage of critical systems) - response within 15 minutes;
+Sev-2 - 1 hour; Sev-3 - 1 business day.
+7. Access Control
+Access follows the principle of least privilege and is role-based (RBAC). Access reviews are
+performed quarterly. Access is removed on the employee's last working day, and for involuntary
+terminations immediately. Production access requires just-in-time elevation with manager
+approval, valid for a maximum of 8 hours.
+8. Backup and Retention
+Critical systems are backed up daily with a recovery point objective (RPO) of 24 hours and a
+recovery time objective (RTO) of 8 hours. Backups are retained for 35 days. HR records are
+retained for 7 years after employment ends; financial records for 10 years; CCTV footage for 30
+days.
+9. Security Awareness
+All employees complete security awareness training within 30 days of joining and annually
+thereafter. Simulated phishing campaigns run quarterly; employees who fail two consecutive
+simulations must retake training.

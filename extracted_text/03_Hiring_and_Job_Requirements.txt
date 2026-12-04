@@ -1,0 +1,124 @@
+
+--- Page 1 ---
+Northwind Technologies Pvt. Ltd. | Internal Use Only
+Page 1
+Northwind Technologies Pvt. Ltd.
+Recruitment, Hiring and Job Requirements
+Document Code: NW-TA-003  |  Version: 1.8  |  Effective: January 1, 2026  |  Owner: Talent Acquisition
+1. Purpose
+This document describes how Northwind recruits staff, the minimum requirements for key job
+families, and the documents required at joining.
+2. Hiring Process
+•
+Step 1: Job requisition approved by Department Head and Finance (typically within 5 working
+days).
+•
+Step 2: Job posted internally for 5 working days before being advertised externally.
+•
+Step 3: CV screening by Talent Acquisition (target: 7 days).
+•
+Step 4: Technical assessment and/or take-home task (max 3 hours).
+•
+Step 5: Two interview rounds: technical/functional, then a culture-fit interview with the hiring
+manager and an HR representative.
+•
+Step 6: Reference and background checks, followed by an offer letter valid for 7 days.
+•
+The target time-to-hire is 30 days from requisition approval.
+3. Minimum Requirements by Role Family
+Role
+Education
+Experience
+Key Skills
+Software Engineer
+(Associate)
+BS in Computer
+Science / Software
+Eng.
+0-2 years
+Python or C#, Git,
+SQL, REST APIs
+Senior Software
+Engineer
+BS/MS in CS or
+related field
+5+ years
+System design, cloud
+(Azure), mentoring,
+CI/CD
+AI / ML Engineer
+BS/MS in CS, Data
+Science or AI
+2+ years
+Python, LLMs, RAG,
+Azure AI Foundry,
+evaluation
+QA Engineer
+BS in CS or related
+field
+1-3 years
+Test automation,
+Selenium/Playwright,
+API testing
+DevOps Engineer
+BS in CS or IT
+3+ years
+Kubernetes,
+Terraform, Azure
+DevOps, monitoring
+
+--- Page 2 ---
+Northwind Technologies Pvt. Ltd. | Internal Use Only
+Page 2
+Role
+Education
+Experience
+Key Skills
+HR Officer
+BBA/MBA with HR
+specialisation
+2+ years
+Labour law, HRIS,
+communication
+Finance Executive
+B.Com / ACCA
+part-qualified
+2+ years
+Accounting, Excel, tax
+compliance
+4. General Eligibility Criteria
+•
+Minimum age of 18 years; valid CNIC (or passport for foreign nationals with work permit).
+•
+Degrees must be from HEC-recognised institutions; foreign degrees need HEC equivalence.
+•
+English proficiency sufficient for written and verbal business communication.
+•
+Candidates who have been dismissed for misconduct by a previous employer within the last 3
+years are not eligible.
+5. Documents Required at Joining
+•
+Original CNIC and 2 photocopies; 4 passport-size photographs.
+•
+Educational certificates and transcripts (attested copies).
+•
+Experience letters and last 3 salary slips from previous employers.
+•
+Experience / relieving letter from the last employer.
+•
+Bank account details (employee's own account) for salary transfer.
+•
+Signed Offer Letter, Employment Contract and Non-Disclosure Agreement.
+6. Compensation Structure
+Salaries are reviewed annually in July. Standard components: Basic Salary (60%), House Rent
+Allowance (30%), Utilities (10%). Benefits include medical insurance (self, spouse, up to 3
+children; in-patient limit PKR 500,000), provident fund (Northwind matches 8% of basic after
+confirmation), and an annual performance bonus ranging from 0 to 3 monthly salaries.
+7. Referrals and Internships
+Employees who refer a successful hire receive a referral bonus of PKR 25,000, paid after the new
+hire completes 6 months. The paid internship programme runs for 3 to 6 months; interns receive a
+monthly stipend of PKR 40,000 and are considered for full-time roles on completion.
+8. Equal Opportunity
+Northwind is an equal opportunity employer. Hiring decisions are made on merit, without regard to
+gender, religion, ethnicity, disability or marital status. Reasonable accommodations are provided to
+candidates with disabilities.

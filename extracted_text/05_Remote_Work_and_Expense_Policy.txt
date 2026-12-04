@@ -1,0 +1,92 @@
+
+--- Page 1 ---
+Northwind Technologies Pvt. Ltd. | Internal Use Only
+Page 1
+Northwind Technologies Pvt. Ltd.
+Remote Work, Travel and Expense
+Reimbursement Policy
+Document Code: NW-OPS-005  |  Version: 2.0  |  Effective: January 1, 2026  |  Owner: Operations & Finance
+1. Hybrid Work Model
+Northwind follows a hybrid model: eligible employees work from the office three days a week
+(Tuesday, Wednesday, Thursday) and may work remotely on Monday and Friday. Fully remote
+arrangements require Head of Department and HR approval and are reviewed every 6 months.
+2. Eligibility for Remote Work
+•
+Employees must have completed their probation period.
+•
+Their most recent performance rating must be 3 or above.
+•
+The role must be suitable for remote delivery (not on-site support or facilities roles).
+•
+Employees must have a stable internet connection of at least 20 Mbps.
+3. Remote Work Expectations
+•
+Be available on Teams and responsive during core hours (11:00 AM - 4:00 PM).
+•
+Use the company VPN and MFA when accessing internal systems.
+•
+Do not work from public Wi-Fi without VPN; do not process Restricted data in public places.
+•
+Attend all in-person events marked 'mandatory' (e.g., quarterly town halls).
+4. Remote Work Allowance
+Eligible employees receive a monthly remote work allowance of PKR 5,000 for internet and
+electricity, paid with salary. A one-time home-office setup allowance of PKR 30,000 (for desk,
+chair, monitor) is available after 12 months of service and can be claimed once every 3 years.
+5. Business Travel
+•
+All business travel must be pre-approved in NorthwindHub at least 7 days in advance (14 days
+for international).
+•
+Domestic flights: economy class. International flights: economy for flights under 6 hours;
+premium economy permitted above 6 hours for Grade M1 and above.
+•
+Hotels: up to PKR 25,000/night domestic (Grade S) and PKR 35,000/night (Grade M and
+above); international limits are set by city tier in the Travel Matrix.
+•
+Per diem for meals: PKR 6,000/day domestic, USD 60/day international.
+
+--- Page 2 ---
+Northwind Technologies Pvt. Ltd. | Internal Use Only
+Page 2
+6. Expense Categories and Limits
+Expense
+Limit
+Receipt Required?
+Local transport (taxi /
+ride-hailing)
+PKR 3,000 per trip
+Yes, above PKR 500
+Client meals and
+entertainment
+PKR 5,000 per head
+Always, with attendee list
+Mobile phone allowance
+PKR 3,000/month (Grade S),
+PKR 6,000 (Grade M)
+No
+Training and certifications
+Up to PKR 100,000/year
+Yes, with manager
+pre-approval
+Mileage (personal vehicle)
+PKR 35 per km
+Trip log required
+7. Claiming Reimbursement
+•
+Submit claims in NorthwindHub within 30 days of the expense with scanned receipts.
+•
+Claims over PKR 50,000 require Head of Department approval; claims over PKR 200,000 also
+require Finance Director approval.
+•
+Approved claims are reimbursed within 10 working days, with the next payroll or by direct bank
+transfer.
+•
+Claims submitted after 60 days will not be reimbursed.
+8. Certification Support
+Northwind pays 100% of exam fees for certifications aligned with the employee's role, such as
+Microsoft AI-103 (Azure AI Apps and Agents Developer), on the first attempt. Retake fees are
+reimbursed at 50%. Employees who leave within 12 months of receiving reimbursement must
+repay the amount on a pro-rata basis.
+9. Non-Compliance
+Fraudulent or duplicate claims are treated as gross misconduct under the Company Policies
+Handbook (NW-HR-001) and may lead to termination and recovery of funds.
