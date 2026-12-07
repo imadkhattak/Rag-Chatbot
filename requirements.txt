@@ -1,7 +1,7 @@
 groq
 python-dotenv
 sentence-transformers
-
-
 pymupdf
-pinecone 
+pinecone
+google-genai
+flask
